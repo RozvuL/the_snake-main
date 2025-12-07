@@ -67,7 +67,7 @@ class Apple(GameObject):
         pygame.draw.rect(screen, self.body_color, rect)
         pygame.draw.rect(screen, BORDER_COLOR, rect, 1)
 class Snake(GameObject):
-    def __init__(self, position = (0,0), length: int = 1, positions: list[tuple] = [(0,0)], direction: tuple = RIGHT, next_direction: tuple = None, body_color =(0, 255, 0) ):
+    def __init__(self, position = (0,0), length: int = 1, positions: list[tuple] = [(0,0)], direction: tuple = RIGHT, next_direction: tuple = None , body_color =(0, 255, 0) ):
             super().__init__(body_color, position)
             self.length = length
             self.positions = positions
